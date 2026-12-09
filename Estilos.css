@@ -1,0 +1,123 @@
+body {
+  background-color: #ffcccc;
+}
+
+p {
+  font-family: "Lucida Calligraphy";
+  color: black;
+}
+
+li {
+  font-family: "Lucida Calligraphy";
+  color: black;
+}
+
+#cecyte {
+  background-image: url("Imagenes/WhatsApp%20Image%202026-10-28%20at%209.02.25%20AM%20(10).jpeg");
+  background-repeat: no-repeat;
+  background-position: center center;
+  height: 400px;
+}
+
+#cecyte:hover {
+  background-image: url("Imagenes/WhatsApp%20Image%202026-10-28%20at%209.02.25%20AM%20(6).jpeg");
+  background-repeat: no-repeat;
+  background-position: center center;
+}
+
+td {
+  font-family: "Lucida Calligraphy";
+}
+
+#contenedor {
+  width: 900px;
+  height: 0%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#Encabezado {
+  background-image: url("Imagenes/Cecytezsofi.png");
+  background-repeat: no-repeat;
+  background-position: center center;
+  height: 400px;
+  text-align: left;
+}
+
+#Contenido {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#Pie {
+  text-align: center;
+  font-weight: bold;
+  font-family: "Segoe Print";
+}
+
+#Menu {
+}
+
+#emenu {
+  text-align: left;
+  float: left;
+}
+
+#venta {
+  background-image: url("Imagenes/WhatsApp%20Image%202026-11-10%20at%2010.12.14%20PM.jpeg");
+  background-repeat: no-repeat;
+  background-position: center center;
+}
+
+#venta:hover {
+  background-image: url("Imagenes/WhatsApp%20Image%202026-10-28%20at%209.02.25%20AM%20(1).jpeg");
+  background-repeat: no-repeat;
+  background-position: center center;
+}
+
+div:hover {
+  font-family: "Lucida Calligraphy";
+}
+
+div {
+  font-family: "Lucida Calligraphy";
+}
+
+#animacion {
+  background-image: url("Imagenes/Captura%20de%20pantalla%202026-11-10%20214356.png");
+  background-repeat: no-repeat;
+  background-position: center center;
+  margin-left: auto;
+  height: 400px;
+}
+
+#taller {
+  background-image: url("Imagenes/cxvcx.jpeg");
+  background-repeat: no-repeat;
+  background-position: center center;
+}
+
+#taller:hover {
+  background-image: url("Imagenes/WhatsApp%20Image%202026-11-10%20at%2010.03.44%20PM.jpeg");
+  background-repeat: no-repeat;
+  background-position: center center;
+}
+
+#alimentos:hover {
+  background-image: url("Imagenes/WhatsApp%20Image%202026-11-10%20at%209.18.51%20fdvdf.jpeg");
+  background-repeat: no-repeat;
+  background-position: center center;
+}
+
+#alimentos {
+  background-image: url("Imagenes/WhatsApp%20Image%202026-11-10%20at%209.18.51%20PM.jpeg");
+  background-repeat: no-repeat;
+  background-position: center center;
+}
+
+#animacion:hover {
+  background-image: url(""), url("Imagenes/WhatsApp%20Image%202026-11-10%20at%209.40.58%20PM.jpeg");
+  height: 400px;
+}
+
